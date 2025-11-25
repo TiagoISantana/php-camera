@@ -1,0 +1,19 @@
+{
+  "name": "tisantan/php-tasks",
+  "description": "Stubs for php-ext-camera",
+  "keywords": [],
+  "authors": [
+    {
+      "name": "Tiago"
+    }
+  ],
+  "type": "project",
+  "require": {
+    "php": ">=8.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "\\": "src/"
+    }
+  }
+}
